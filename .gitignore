@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# 小窓が作るもの（環境・人ごとに異なるため共有しない）
+overlay/.venv/
+overlay/overlay_settings.json
+overlay/overlay_log.txt
